@@ -1,4 +1,4 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="es">
   <head>
     <meta charset="UTF-8" />
@@ -6,11 +6,45 @@
     <link rel="icon" href="/favicon.ico" type="image/x-icon" />
     <link rel="stylesheet" href="styles/normalize.css" />
     <link rel="stylesheet" href="styles/index.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "gsap": "./node_modules/gsap/index.js",
+          "gsap/ScrollTrigger": "./node_modules/gsap/ScrollTrigger.js"
+        }
+      }
+    </script>
     <title>Mi Portafolio</title>
   </head>
   <body>
-    <section class="main">
-      <header class="hero">
+    <!-- 1. HEADER GLOBAL CON BARRA DE NAVEGACIÓN STICKY -->
+    <header class="header">
+      <div class="header__container">
+        <a href="#hero" class="header__logo">Diego Esteban</a>
+        <nav class="nav">
+          <ul class="nav__list">
+            <li class="nav__item">
+              <a href="#hero" class="nav__link nav__link--active">Inicio</a>
+            </li>
+            <li class="nav__item">
+              <a href="#skills" class="nav__link">Habilidades</a>
+            </li>
+            <li class="nav__item">
+              <a href="#projects" class="nav__link">Proyectos</a>
+            </li>
+            <li class="nav__item">
+              <a href="#contact" class="nav__link">Contacto</a>
+            </li>
+          </ul>
+        </nav>
+        <a href="#" class="header__cv-button">Descargar CV</a>
+      </div>
+    </header>
+
+    <!-- 2. CONTENIDO PRINCIPAL ENVOLVENTE (MAIN) -->
+    <main class="main">
+      <!-- HERO SECTION -->
+      <section class="hero" id="hero">
         <div class="hero__info">
           <h1 class="hero__title">Diego Esteban Quevedo</h1>
           <p class="hero__role">
@@ -27,15 +61,13 @@
             para crecer como desarrollador.
           </p>
           <nav class="hero__nav">
-            <a href="#" class="hero__link">Descargar CV</a>
             <a
               href="https://github.com/dieguitoqb947-commits?tab=repositories"
               class="hero__link"
               target="_blank"
               rel="noopener noreferrer"
-              >Enlace a GitHub</a
+              >GitHub</a
             >
-            <a href="#contact" class="hero__link">Hablemos</a>
           </nav>
         </div>
         <div class="hero__photo-wrapper">
@@ -45,36 +77,77 @@
             alt="foto de perfil Diego"
           />
         </div>
-      </header>
+      </section>
 
-      <section class="skills">
+      <!-- SKILLS SECTION -->
+      <section class="skills" id="skills">
         <h2 class="skills__title">Habilidades y herramientas</h2>
         <div class="skills__logos">
-          <img src="images/logos/html5.png" alt="HTML5" class="skills__logo" />
-          <img src="images/logos/css.png" alt="CSS3" class="skills__logo" />
-          <img
-            src="images/logos/js.svg"
-            alt="JavaScript"
-            class="skills__logo"
-          />
-          <img src="images/logos/git.png" alt="Git" class="skills__logo" />
-          <img
-            src="images/logos/github.png"
-            alt="GitHub"
-            class="skills__logo"
-          />
-          <img
-            src="images/logos/chatgpt.png"
-            alt="ChatGPT"
-            class="skills__logo"
-          />
+          <figure class="skills__item" title="HTML5">
+            <img
+              src="images/logos/html5.png"
+              alt="HTML5"
+              class="skills__logo"
+            />
+            <figcaption class="skills__name">HTML5</figcaption>
+          </figure>
+          <figure class="skills__item" title="CSS3">
+            <img src="images/logos/css.png" alt="CSS3" class="skills__logo" />
+            <figcaption class="skills__name">CSS3</figcaption>
+          </figure>
+          <figure class="skills__item" title="JavaScript">
+            <img
+              src="images/logos/js.svg"
+              alt="JavaScript"
+              class="skills__logo"
+            />
+            <figcaption class="skills__name">JavaScript</figcaption>
+          </figure>
+          <figure class="skills__item" title="Git">
+            <img src="images/logos/git.png" alt="Git" class="skills__logo" />
+            <figcaption class="skills__name">Git</figcaption>
+          </figure>
+          <figure class="skills__item" title="GitHub">
+            <img
+              src="images/logos/github.png"
+              alt="GitHub"
+              class="skills__logo"
+            />
+            <figcaption class="skills__name">GitHub</figcaption>
+          </figure>
+          <figure class="skills__item" title="ChatGPT">
+            <img
+              src="images/logos/chatgpt.png"
+              alt="ChatGPT"
+              class="skills__logo"
+            />
+            <figcaption class="skills__name">ChatGPT</figcaption>
+          </figure>
         </div>
       </section>
 
-      <section class="projects">
-        <h2 class="projects__title">Proyectos destacados</h2>
+      <!-- PROJECTS SECTION -->
+      <section class="projects" id="projects">
+        <div class="projects__header">
+          <h2 class="projects__title">Proyectos destacados</h2>
+          <!-- BOTONES DE FILTRADO DINÁMICO (JS INTERMEDIO READY) -->
+          <div class="projects__filters">
+            <button
+              class="projects__filter-btn projects__filter-btn--active"
+              data-filter="all"
+            >
+              Todos
+            </button>
+            <button class="projects__filter-btn" data-filter="web-page">
+              Páginas Web
+            </button>
+            <button class="projects__filter-btn" data-filter="web-app">
+              Apps Web
+            </button>
+          </div>
+        </div>
         <ul class="projects__list">
-          <li class="projects__item">
+          <li class="projects__item" data-category="web-page">
             <article class="card">
               <div class="card__image-wrapper">
                 <img
@@ -99,13 +172,12 @@
                 <span class="card__tag">Página web</span>
                 <h3 class="card__title">TriplePeaks Cafetería</h3>
                 <p class="card__description">
-                  Desarrollo de una landing page responsiva para una cafetería
-                  siguiendo un brief de diseño. Incluye estructura semántica,
-                  maquetación con Flexbox, creación de secciones nuevas y un
-                  formulario de contacto funcional. Logro: Implementé desde cero
-                  el diseño completo de la página, organicé el proyecto con
-                  buenas prácticas y publiqué la versión final utilizando GitHub
-                  Pages.
+                  Landing page responsiva para una cafetería creada con HTML
+                  semántico y Flexbox. Resuelve la necesidad de presentar la
+                  marca de forma clara en desktop y móvil, con secciones
+                  ordenadas y un formulario funcional. Me permitió reforzar
+                  maquetación responsive, estructura semántica y organización de
+                  componentes visuales.
                 </p>
                 <nav class="card__links">
                   <a
@@ -136,11 +208,11 @@
               </div>
             </article>
           </li>
-          <li class="projects__item">
+          <li class="projects__item" data-category="web-page">
             <article class="card">
               <div class="card__image-wrapper card__image-wrapper--shadow">
                 <img
-                  src="images\nodo.png"
+                  src="images/nodo.png"
                   alt="nodo-project"
                   class="card__image"
                 />
@@ -161,14 +233,12 @@
                 <span class="card__tag">Página web</span>
                 <h3 class="card__title">NODO</h3>
                 <p class="card__description">
-                  Startup enfocada en automatizar procesos de marketing digital
-                  mediante flujos inteligentes impulsados por IA y herramientas
-                  como n8n. El proyecto busca optimizar tareas repetitivas,
-                  centralizar operaciones y mejorar la eficiencia en la
-                  ejecución de campañas, seguimiento de leads y gestión de
-                  procesos clave dentro del trabajo diario. NODO está pensado
-                  para ayudar a equipos y negocios a escalar sus operaciones con
-                  sistemas más ágiles, conectados y automatizados.
+                  Sitio web construido con herramientas de IA y flujos como n8n
+                  para darle más visibilidad a la marca y comunicar mejor su
+                  propuesta de valor. El reto fue traducir una idea de negocio
+                  en una presencia digital clara, y me ayudó a reforzar el uso
+                  estratégico de IA, jerarquía visual y redacción orientada a
+                  conversión.
                 </p>
                 <nav class="card__links">
                   <a
@@ -194,11 +264,11 @@
               </div>
             </article>
           </li>
-          <li class="projects__item">
+          <li class="projects__item" data-category="web-app">
             <article class="card">
               <div class="card__image-wrapper card__image-wrapper--shadow">
                 <img
-                  src="images\apppolicytracker.png"
+                  src="images/apppolicytracker.png"
                   alt="policy-tracker-project"
                   class="card__image"
                 />
@@ -219,13 +289,12 @@
                 <span class="card__tag">App web</span>
                 <h3 class="card__title">Policy Review Tracker</h3>
                 <p class="card__description">
-                  Aplicación para registrar y dar seguimiento al trackeo de
-                  pólizas de seguro dentro de mi flujo de trabajo diario. Fue
-                  construida en menos de un día con enfoque AI-native usando
-                  Google Antigravity y el modelo Opus 4.6. La aplicación
-                  permite almacenar y consultar información en una base de
-                  datos con Firestore, facilitando el seguimiento organizado de
-                  cada caso y mejorando la eficiencia del proceso operativo.
+                  Aplicación para registrar y dar seguimiento a pólizas de
+                  seguro en el flujo de trabajo diario. Usa Firestore para
+                  guardar y consultar datos, y resuelve el problema de llevar un
+                  control claro de cada caso sin perder trazabilidad. Me ayudó a
+                  practicar integración con base de datos, persistencia de
+                  información y estructura de flujos operativos.
                 </p>
                 <nav class="card__links">
                   <a
@@ -251,11 +320,11 @@
               </div>
             </article>
           </li>
-          <li class="projects__item">
+          <li class="projects__item" data-category="web-app">
             <article class="card">
               <div class="card__image-wrapper card__image-wrapper--shadow">
                 <img
-                  src="images\appgastos.png"
+                  src="images/appgastos.png"
                   alt="JS-project"
                   class="card__image"
                 />
@@ -276,14 +345,11 @@
                 <span class="card__tag">App web</span>
                 <h3 class="card__title">Aplicacion de Gastos</h3>
                 <p class="card__description">
-                  Aplicación de control de gastos desarrollada con JavaScript,
-                  donde implementé la lógica para registrar, organizar y
-                  visualizar los movimientos de forma clara e intuitiva. La
-                  aplicación permite a los usuarios agregar, editar y eliminar
-                  gastos en tiempo real, con filtrado por categoría. Implementé
-                  persistencia de datos utilizando localStorage y una interfaz
-                  intuitiva que mejora la experiencia del usuario al gestionar
-                  sus finanzas personales.
+                  Aplicación de control de gastos hecha con JavaScript. Permite
+                  agregar, editar, eliminar y filtrar movimientos por categoría,
+                  con persistencia en localStorage para no perder la información
+                  entre sesiones. Aquí reforcé lógica de estado, manipulación
+                  del DOM y manejo de datos persistentes.
                 </p>
                 <nav class="card__links">
                   <a
@@ -309,57 +375,180 @@
               </div>
             </article>
           </li>
+          <li class="projects__item" data-category="web-app">
+            <article class="card">
+              <div class="card__image-wrapper card__image-wrapper--shadow">
+                <img
+                  src="images/appwebviajes.png"
+                  alt="around-the-us-project"
+                  class="card__image"
+                />
+                <div class="card__logos">
+                  <img
+                    src="images/logos/js.svg"
+                    alt="JavaScript"
+                    class="card__logo"
+                  />
+                  <img
+                    src="images/logos/react.png"
+                    alt="React"
+                    class="card__logo"
+                  />
+                </div>
+              </div>
+              <div class="card__info card__info-js">
+                <span class="card__tag">App web</span>
+                <h3 class="card__title">Around the US</h3>
+                <p class="card__description">
+                  Web app para publicar fotos de paisajes mediante un formulario
+                  validado. Permite añadir tarjetas, dar me gusta, eliminar
+                  publicaciones y abrir un modal con la imagen completa al hacer
+                  clic. Me sirvió para practicar validación de formularios, CRUD
+                  básico, manejo de modales y actualización de la interfaz en
+                  tiempo real.
+                </p>
+                <nav class="card__links">
+                  <a
+                    href="https://web-project-around-es-pi.vercel.app/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="card__link"
+                  >
+                    <img
+                      src="images/logos/link.svg"
+                      alt="link-demo"
+                      class="card__link-icon"
+                    />Demo en vivo
+                  </a>
+                  <a href="#" class="card__link">
+                    <img
+                      src="images/logos/github2.png"
+                      alt="link-github"
+                      class="card__link-icon"
+                    />
+                  </a>
+                </nav>
+              </div>
+            </article>
+          </li>
+          <li class="projects__item" data-category="web-app">
+            <article class="card card--ticket">
+              <div
+                class="card__image-wrapper card__image-wrapper--shadow card__image-wrapper--swap"
+              >
+                <img
+                  src="images/tickets.png"
+                  alt="ticket-generator-input-view"
+                  class="card__image card__image--primary"
+                />
+                <img
+                  src="images/ticketGenerated.png"
+                  alt="ticket-generator-ticket-view"
+                  class="card__image card__image--secondary"
+                />
+                <div class="card__logos">
+                  <img
+                    src="images/logos/js.svg"
+                    alt="JavaScript"
+                    class="card__logo"
+                  />
+                  <img
+                    src="images/logos/react.png"
+                    alt="React"
+                    class="card__logo"
+                  />
+                </div>
+              </div>
+              <div class="card__info card__info-js">
+                <span class="card__tag">App web</span>
+                <h3 class="card__title">Ticket Generator</h3>
+                <p class="card__description">
+                  App que genera tickets con número serial aleatorio y valida
+                  los datos del usuario antes de mostrar el resultado. Presenta
+                  dos vistas, una de captura y otra del ticket final, para
+                  representar el flujo completo de forma clara. Me ayudó a
+                  reforzar validación, generación de datos dinámicos y diseño de
+                  vistas alternas dentro de una misma experiencia.
+                </p>
+                <nav class="card__links">
+                  <a
+                    href="https://ticket-generator-neon-eight.vercel.app/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="card__link"
+                  >
+                    <img
+                      src="images/logos/link.svg"
+                      alt="link-demo"
+                      class="card__link-icon"
+                    />Demo en vivo
+                  </a>
+                  <a href="#" class="card__link">
+                    <img
+                      src="images/logos/github2.png"
+                      alt="link-github"
+                      class="card__link-icon"
+                    />
+                  </a>
+                </nav>
+              </div>
+            </article>
+          </li>
         </ul>
       </section>
-      <footer class="contact" id="contact">
-        <div class="contact__info">
-          <h2 class="contact__title">Contacto</h2>
-          <p class="contact__text">student@tripleten.com</p>
-          <ul class="contact__links">
-            <li class="contact__item">
-              <a
-                href="https://www.linkedin.com/in/diego-quevedo-24a549233"
-                target="_blank"
-                rel="noopener noreferrer"
-                ><img
-                  src="./images/Social Icons/LinkedIn/Negative.png"
-                  alt="linkedin-logo"
-                  class="contact__icon"
-              /></a>
-            </li>
-            <li class="contact__item">
-              <a
-                href="https://www.facebook.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                ><img
-                  src="./images/Social Icons/Facebook/Negative.png"
-                  alt="facebook-logo"
-                  class="contact__icon"
-              /></a>
-            </li>
-            <li class="contact__item">
-              <a
-                href="https://www.instagram.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                ><img
-                  src="./images/Social Icons/Instagram/Negative.png"
-                  alt="instagram-logo"
-                  class="contact__icon"
-              /></a>
-            </li>
-            <li class="contact__item">
-              <a href="https://x.com" target="_blank" rel="noopener noreferrer"
-                ><img
-                  src="./images/Social Icons/X (Twitter)/Negative.png"
-                  alt="xlogo"
-                  class="contact__icon"
-              /></a>
-            </li>
-          </ul>
-        </div>
-      </footer>
-    </section>
+    </main>
+
+    <!-- 3. PIE DE PÁGINA (FOOTER) INDEPENDIENTE -->
+    <footer class="contact" id="contact">
+      <div class="contact__info">
+        <h2 class="contact__title">Contacto</h2>
+        <p class="contact__text">student@tripleten.com</p>
+        <ul class="contact__links">
+          <li class="contact__item">
+            <a
+              href="https://www.linkedin.com/in/diego-quevedo-24a549233"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><img
+                src="./images/Social Icons/LinkedIn/Negative.png"
+                alt="linkedin-logo"
+                class="contact__icon"
+            /></a>
+          </li>
+          <li class="contact__item">
+            <a
+              href="https://www.facebook.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><img
+                src="./images/Social Icons/Facebook/Negative.png"
+                alt="facebook-logo"
+                class="contact__icon"
+            /></a>
+          </li>
+          <li class="contact__item">
+            <a
+              href="https://www.instagram.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><img
+                src="./images/Social Icons/Instagram/Negative.png"
+                alt="instagram-logo"
+                class="contact__icon"
+            /></a>
+          </li>
+          <li class="contact__item">
+            <a href="https://x.com" target="_blank" rel="noopener noreferrer"
+              ><img
+                src="./images/Social Icons/X (Twitter)/Negative.png"
+                alt="xlogo"
+                class="contact__icon"
+            /></a>
+          </li>
+        </ul>
+      </div>
+    </footer>
+
+    <script type="module" src="scripts/main.js"></script>
   </body>
 </html>

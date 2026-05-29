@@ -1,1 +1,18 @@
+# Sistema operativo
 .DS_Store
+Thumbs.db
+
+# Dependencias (esta es la carpeta pesada que mencionabas)
+node_modules/
+jspm_packages/
+
+# Carpetas de construcción (Vite)
+dist/
+dist-ssr/
+*.local
+
+# Logs y archivos temporales
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.eslintcache
