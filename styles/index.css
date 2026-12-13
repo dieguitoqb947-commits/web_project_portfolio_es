@@ -548,6 +548,7 @@ body {
   border: 1px solid var(--color-border);
   border-radius: 8px;
   backdrop-filter: blur(4px);
+  object-fit: contain;
 }
 
 .card__info {
@@ -613,7 +614,7 @@ body {
   transition: opacity 0.3s ease;
 }
 
-.card__link-icon[alt="link-github"] {
+.card__link-icon--github {
   width: 100px;
   height: 24px;
 }
@@ -622,7 +623,7 @@ body {
   opacity: 1;
 }
 
-.card__link:hover .card__link-icon[alt="link-github"] {
+.card__link:hover .card__link-icon--github {
   filter: brightness(0) invert(1);
   opacity: 1;
 }

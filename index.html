@@ -14,7 +14,11 @@
         }
       }
     </script>
-    <title>Mi Portafolio</title>
+    <title>Diego Esteban Quevedo | Desarrollador Full-Stack</title>
+    <meta
+      name="description"
+      content="Portafolio de Diego Esteban Quevedo, desarrollador full-stack junior. Aplicaciones con TypeScript, React, Node.js y MongoDB: Skills Hub, Around the U.S. y SnapOne."
+    />
   </head>
   <body>
     <!-- 1. HEADER GLOBAL CON BARRA DE NAVEGACIÓN STICKY -->
@@ -37,7 +41,12 @@
             </li>
           </ul>
         </nav>
-        <a href="#" class="header__cv-button">Descargar CV</a>
+        <a
+          href="files/Web_Developer_Diego_Quevedo_cv.pdf"
+          class="header__cv-button"
+          download
+          >Descargar CV</a
+        >
       </div>
     </header>
 
@@ -51,22 +60,27 @@
             Desarrollador Full-Stack Junior | TypeScript, React, Node.js
           </p>
           <p class="hero__description">
-            Desarrollador web junior con experiencia práctica creando interfaces
-            limpias y responsivas con HTML, CSS, JavaScript y React, así como
-            implementando lógica básica de back-end. Ha trabajado en proyectos
-            formativos que siguen procesos reales de desarrollo, usando Git,
-            GitHub y Figma. Disfruta colaborar en equipo, mantener un código
-            claro y resolver problemas de forma estructurada. Motivado por
-            seguir aprendiendo, asumir nuevos retos y aprovechar oportunidades
-            para crecer como desarrollador.
+            Construyo aplicaciones web con TypeScript, React, Node.js y MongoDB:
+            autenticación, APIs REST y prácticas de seguridad. Graduado del
+            bootcamp de TripleTen, combino esa base técnica con más de cuatro
+            años en soporte, operaciones y comunicación digital. Busco
+            oportunidades freelance o de tiempo completo para seguir creando
+            productos claros, escalables y centrados en el usuario.
           </p>
           <nav class="hero__nav">
             <a
-              href="https://github.com/dieguitoqb947-commits?tab=repositories"
-              class="hero__link"
+              href="https://github.com/dieguitoqb947-commits"
+              class="hero__link hero__link--primary"
               target="_blank"
               rel="noopener noreferrer"
               >GitHub</a
+            >
+            <a
+              href="https://www.linkedin.com/in/diego-quevedo-24a549233"
+              class="hero__link"
+              target="_blank"
+              rel="noopener noreferrer"
+              >LinkedIn</a
             >
           </nav>
         </div>
@@ -74,7 +88,7 @@
           <img
             src="images/foto_perfil.jpeg"
             class="hero__photo"
-            alt="foto de perfil Diego"
+            alt="Retrato de Diego Esteban Quevedo"
           />
         </div>
       </section>
@@ -86,31 +100,63 @@
           <figure class="skills__item" title="HTML5">
             <img
               src="images/logos/html5.png"
-              alt="HTML5"
+              alt=""
               class="skills__logo"
             />
             <figcaption class="skills__name">HTML5</figcaption>
           </figure>
           <figure class="skills__item" title="CSS3">
-            <img src="images/logos/css.png" alt="CSS3" class="skills__logo" />
+            <img src="images/logos/css.png" alt="" class="skills__logo" />
             <figcaption class="skills__name">CSS3</figcaption>
           </figure>
           <figure class="skills__item" title="JavaScript">
             <img
               src="images/logos/js.svg"
-              alt="JavaScript"
+              alt=""
               class="skills__logo"
             />
             <figcaption class="skills__name">JavaScript</figcaption>
           </figure>
+          <figure class="skills__item" title="TypeScript">
+            <img
+              src="images/logos/typescript.svg"
+              alt=""
+              class="skills__logo"
+            />
+            <figcaption class="skills__name">TypeScript</figcaption>
+          </figure>
+          <figure class="skills__item" title="React">
+            <img
+              src="images/logos/react.png"
+              alt=""
+              class="skills__logo"
+            />
+            <figcaption class="skills__name">React</figcaption>
+          </figure>
+          <figure class="skills__item" title="Node.js">
+            <img
+              src="images/logos/nodejs.svg"
+              alt=""
+              class="skills__logo"
+            />
+            <figcaption class="skills__name">Node.js</figcaption>
+          </figure>
+          <figure class="skills__item" title="MongoDB">
+            <img
+              src="images/logos/mongodb.svg"
+              alt=""
+              class="skills__logo"
+            />
+            <figcaption class="skills__name">MongoDB</figcaption>
+          </figure>
           <figure class="skills__item" title="Git">
-            <img src="images/logos/git.png" alt="Git" class="skills__logo" />
+            <img src="images/logos/git.png" alt="" class="skills__logo" />
             <figcaption class="skills__name">Git</figcaption>
           </figure>
           <figure class="skills__item" title="GitHub">
             <img
               src="images/logos/github.png"
-              alt="GitHub"
+              alt=""
               class="skills__logo"
             />
             <figcaption class="skills__name">GitHub</figcaption>
@@ -118,7 +164,7 @@
           <figure class="skills__item" title="ChatGPT">
             <img
               src="images/logos/chatgpt.png"
-              alt="ChatGPT"
+              alt=""
               class="skills__logo"
             />
             <figcaption class="skills__name">ChatGPT</figcaption>
@@ -147,12 +193,196 @@
           </div>
         </div>
         <ul class="projects__list">
+          <li class="projects__item" data-category="web-app">
+            <article class="card">
+              <div class="card__image-wrapper card__image-wrapper--shadow">
+                <img
+                  src="images/skillshub.png"
+                  alt="Skills Hub, plataforma full-stack de contratación por habilidades"
+                  class="card__image"
+                />
+                <div class="card__logos">
+                  <img
+                    src="images/logos/react.png"
+                    alt="React"
+                    class="card__logo"
+                  />
+                  <img
+                    src="images/logos/nodejs.svg"
+                    alt="Node.js"
+                    class="card__logo"
+                  />
+                </div>
+              </div>
+              <div class="card__info card__info-js">
+                <span class="card__tag">App full-stack</span>
+                <h3 class="card__title">Skills Hub</h3>
+                <p class="card__description">
+                  Proyecto final full-stack de TripleTen para contratar por
+                  habilidades: cada profesional publica una compensación base en
+                  su moneda y la empresa la convierte a dólares para enviar una
+                  oferta por encima de ese piso. Integra la Frankfurter API (11
+                  monedas) con manejo de errores HTTP y de red, cuentas de
+                  empresa con JWT y bcrypt, validación antes del controlador,
+                  Helmet y Winston.
+                </p>
+                <nav class="card__links">
+                  <a
+                    href="https://project-skillshub-01-client.vercel.app"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="card__link"
+                  >
+                    <img
+                      src="images/logos/link.svg"
+                      alt=""
+                      class="card__link-icon"
+                    />Demo en vivo
+                  </a>
+                  <a
+                    href="https://github.com/dieguitoqb947-commits/project-skillshub-01"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="card__link"
+                  >
+                    <img
+                      src="images/logos/github2.png"
+                      alt="Código en GitHub"
+                      class="card__link-icon card__link-icon--github"
+                    />
+                  </a>
+                </nav>
+              </div>
+            </article>
+          </li>
+          <li class="projects__item" data-category="web-app">
+            <article class="card">
+              <div class="card__image-wrapper card__image-wrapper--shadow">
+                <img
+                  src="images/appwebviajes.png"
+                  alt="Around the U.S., aplicación full-stack para compartir lugares"
+                  class="card__image"
+                />
+                <div class="card__logos">
+                  <img
+                    src="images/logos/react.png"
+                    alt="React"
+                    class="card__logo"
+                  />
+                  <img
+                    src="images/logos/nodejs.svg"
+                    alt="Node.js"
+                    class="card__logo"
+                  />
+                </div>
+              </div>
+              <div class="card__info card__info-js">
+                <span class="card__tag">App full-stack</span>
+                <h3 class="card__title">Around the U.S.</h3>
+                <p class="card__description">
+                  Aplicación full-stack para compartir lugares mediante tarjetas:
+                  registro e inicio de sesión, edición de perfil y avatar, y
+                  alta, me gusta y eliminación de tarjetas propias.
+                  Autenticación con JWT, contraseñas con hash (bcrypt), rutas
+                  protegidas en el cliente, limitación de solicitudes y CORS.
+                  Stack: React, TypeScript, Vite, Node.js, Express y MongoDB.
+                </p>
+                <nav class="card__links">
+                  <a
+                    href="https://web-project-around-full-client-mu.vercel.app"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="card__link"
+                  >
+                    <img
+                      src="images/logos/link.svg"
+                      alt=""
+                      class="card__link-icon"
+                    />Demo en vivo
+                  </a>
+                  <a
+                    href="https://github.com/dieguitoqb947-commits/web_project_around_full"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="card__link"
+                  >
+                    <img
+                      src="images/logos/github2.png"
+                      alt="Código en GitHub"
+                      class="card__link-icon card__link-icon--github"
+                    />
+                  </a>
+                </nav>
+              </div>
+            </article>
+          </li>
+          <li class="projects__item" data-category="web-app">
+            <article class="card">
+              <div class="card__image-wrapper card__image-wrapper--shadow">
+                <img
+                  src="images/snapone.png"
+                  alt="SnapOne, libreta web full-stack con corrección de notas"
+                  class="card__image"
+                />
+                <div class="card__logos">
+                  <img
+                    src="images/logos/react.png"
+                    alt="React"
+                    class="card__logo"
+                  />
+                  <img
+                    src="images/logos/nodejs.svg"
+                    alt="Node.js"
+                    class="card__logo"
+                  />
+                </div>
+              </div>
+              <div class="card__info card__info-js">
+                <span class="card__tag">App full-stack</span>
+                <h3 class="card__title">SnapOne</h3>
+                <p class="card__description">
+                  Libreta web con cuentas de usuario: cuadernos y notas
+                  privados, etiquetas y papelera con recuperación. Al guardar
+                  conserva el original y genera una versión corregida con
+                  LanguageTool y reglas propias en el servidor; la nota se
+                  guarda aunque el corrector no responda. Stack: React, Vite,
+                  Node.js, Express, TypeScript, MongoDB, JWT y bcrypt.
+                </p>
+                <nav class="card__links">
+                  <a
+                    href="https://lat-web-notes-full-wxbr.vercel.app"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="card__link"
+                  >
+                    <img
+                      src="images/logos/link.svg"
+                      alt=""
+                      class="card__link-icon"
+                    />Demo en vivo
+                  </a>
+                  <a
+                    href="https://github.com/dieguitoqb947-commits/snap-one-project"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="card__link"
+                  >
+                    <img
+                      src="images/logos/github2.png"
+                      alt="Código en GitHub"
+                      class="card__link-icon card__link-icon--github"
+                    />
+                  </a>
+                </nav>
+              </div>
+            </article>
+          </li>
           <li class="projects__item" data-category="web-page">
             <article class="card">
               <div class="card__image-wrapper">
                 <img
                   src="images/Rectangle 3.png"
-                  alt="coffee-project"
+                  alt="Landing page de TriplePeaks Cafetería"
                   class="card__image"
                 />
                 <div class="card__logos">
@@ -187,7 +417,7 @@
                     class="card__link"
                     ><img
                       src="images/logos/link.svg"
-                      alt="link-demo"
+                      alt=""
                       class="card__link-icon"
                     />Demo en vivo</a
                   >
@@ -200,120 +430,8 @@
                   >
                     <img
                       src="images/logos/github2.png"
-                      alt="link-github"
-                      class="card__link-icon"
-                    />
-                  </a>
-                </nav>
-              </div>
-            </article>
-          </li>
-          <li class="projects__item" data-category="web-page">
-            <article class="card">
-              <div class="card__image-wrapper card__image-wrapper--shadow">
-                <img
-                  src="images/nodo.png"
-                  alt="nodo-project"
-                  class="card__image"
-                />
-                <div class="card__logos">
-                  <img
-                    src="images/logos/antigravity-icon__full-color.png"
-                    alt="Google Antigravity"
-                    class="card__logo"
-                  />
-                  <img
-                    src="images/logos/claude-icon-logo.png"
-                    alt="Claude"
-                    class="card__logo"
-                  />
-                </div>
-              </div>
-              <div class="card__info card__info-js">
-                <span class="card__tag">Página web</span>
-                <h3 class="card__title">NODO</h3>
-                <p class="card__description">
-                  Sitio web construido con herramientas de IA y flujos como n8n
-                  para darle más visibilidad a la marca y comunicar mejor su
-                  propuesta de valor. El reto fue traducir una idea de negocio
-                  en una presencia digital clara, y me ayudó a reforzar el uso
-                  estratégico de IA, jerarquía visual y redacción orientada a
-                  conversión.
-                </p>
-                <nav class="card__links">
-                  <a
-                    href="https://www.conectanodo.com/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="card__link"
-                  >
-                    <img
-                      src="images/logos/link.svg"
-                      alt="link-demo"
-                      class="card__link-icon"
-                    />Demo en vivo
-                  </a>
-                  <a href="#" class="card__link">
-                    <img
-                      src="images/logos/github2.png"
-                      alt="link-github"
-                      class="card__link-icon"
-                    />
-                  </a>
-                </nav>
-              </div>
-            </article>
-          </li>
-          <li class="projects__item" data-category="web-app">
-            <article class="card">
-              <div class="card__image-wrapper card__image-wrapper--shadow">
-                <img
-                  src="images/apppolicytracker.png"
-                  alt="policy-tracker-project"
-                  class="card__image"
-                />
-                <div class="card__logos">
-                  <img
-                    src="images/logos/antigravity-icon__full-color.png"
-                    alt="Google Antigravity"
-                    class="card__logo"
-                  />
-                  <img
-                    src="images/logos/claude-icon-logo.png"
-                    alt="Claude"
-                    class="card__logo"
-                  />
-                </div>
-              </div>
-              <div class="card__info card__info-js">
-                <span class="card__tag">App web</span>
-                <h3 class="card__title">Policy Review Tracker</h3>
-                <p class="card__description">
-                  Aplicación para registrar y dar seguimiento a pólizas de
-                  seguro en el flujo de trabajo diario. Usa Firestore para
-                  guardar y consultar datos, y resuelve el problema de llevar un
-                  control claro de cada caso sin perder trazabilidad. Me ayudó a
-                  practicar integración con base de datos, persistencia de
-                  información y estructura de flujos operativos.
-                </p>
-                <nav class="card__links">
-                  <a
-                    href="https://policy-review-tracker.web.app/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="card__link"
-                  >
-                    <img
-                      src="images/logos/link.svg"
-                      alt="link-demo"
-                      class="card__link-icon"
-                    />Demo en vivo
-                  </a>
-                  <a href="#" class="card__link">
-                    <img
-                      src="images/logos/github2.png"
-                      alt="link-github"
-                      class="card__link-icon"
+                      alt="Código en GitHub"
+                      class="card__link-icon card__link-icon--github"
                     />
                   </a>
                 </nav>
@@ -325,7 +443,7 @@
               <div class="card__image-wrapper card__image-wrapper--shadow">
                 <img
                   src="images/appgastos.png"
-                  alt="JS-project"
+                  alt="Aplicación de control de gastos"
                   class="card__image"
                 />
                 <div class="card__logos">
@@ -360,71 +478,20 @@
                   >
                     <img
                       src="images/logos/link.svg"
-                      alt="link-demo"
+                      alt=""
                       class="card__link-icon"
                     />Demo en vivo
                   </a>
-                  <a href="#" class="card__link">
-                    <img
-                      src="images/logos/github2.png"
-                      alt="link-github"
-                      class="card__link-icon"
-                    />
-                  </a>
-                </nav>
-              </div>
-            </article>
-          </li>
-          <li class="projects__item" data-category="web-app">
-            <article class="card">
-              <div class="card__image-wrapper card__image-wrapper--shadow">
-                <img
-                  src="images/appwebviajes.png"
-                  alt="around-the-us-project"
-                  class="card__image"
-                />
-                <div class="card__logos">
-                  <img
-                    src="images/logos/js.svg"
-                    alt="JavaScript"
-                    class="card__logo"
-                  />
-                  <img
-                    src="images/logos/react.png"
-                    alt="React"
-                    class="card__logo"
-                  />
-                </div>
-              </div>
-              <div class="card__info card__info-js">
-                <span class="card__tag">App web</span>
-                <h3 class="card__title">Around the US</h3>
-                <p class="card__description">
-                  Web app para publicar fotos de paisajes mediante un formulario
-                  validado. Permite añadir tarjetas, dar me gusta, eliminar
-                  publicaciones y abrir un modal con la imagen completa al hacer
-                  clic. Me sirvió para practicar validación de formularios, CRUD
-                  básico, manejo de modales y actualización de la interfaz en
-                  tiempo real.
-                </p>
-                <nav class="card__links">
                   <a
-                    href="https://web-project-around-es-pi.vercel.app/"
+                    href="https://github.com/dieguitoqb947-commits/web_project_expenses_es"
                     target="_blank"
                     rel="noopener noreferrer"
                     class="card__link"
                   >
                     <img
-                      src="images/logos/link.svg"
-                      alt="link-demo"
-                      class="card__link-icon"
-                    />Demo en vivo
-                  </a>
-                  <a href="#" class="card__link">
-                    <img
                       src="images/logos/github2.png"
-                      alt="link-github"
-                      class="card__link-icon"
+                      alt="Código en GitHub"
+                      class="card__link-icon card__link-icon--github"
                     />
                   </a>
                 </nav>
@@ -438,12 +505,12 @@
               >
                 <img
                   src="images/tickets.png"
-                  alt="ticket-generator-input-view"
+                  alt="Formulario de Ticket Generator"
                   class="card__image card__image--primary"
                 />
                 <img
                   src="images/ticketGenerated.png"
-                  alt="ticket-generator-ticket-view"
+                  alt="Ticket generado por Ticket Generator"
                   class="card__image card__image--secondary"
                 />
                 <div class="card__logos">
@@ -479,15 +546,20 @@
                   >
                     <img
                       src="images/logos/link.svg"
-                      alt="link-demo"
+                      alt=""
                       class="card__link-icon"
                     />Demo en vivo
                   </a>
-                  <a href="#" class="card__link">
+                  <a
+                    href="https://github.com/dieguitoqb947-commits/ticket-generator"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="card__link"
+                  >
                     <img
                       src="images/logos/github2.png"
-                      alt="link-github"
-                      class="card__link-icon"
+                      alt="Código en GitHub"
+                      class="card__link-icon card__link-icon--github"
                     />
                   </a>
                 </nav>
@@ -502,46 +574,31 @@
     <footer class="contact" id="contact">
       <div class="contact__info">
         <h2 class="contact__title">Contacto</h2>
-        <p class="contact__text">student@tripleten.com</p>
+        <a href="mailto:diego98qb@outlook.com" class="contact__text"
+          >diego98qb@outlook.com</a
+        >
         <ul class="contact__links">
           <li class="contact__item">
             <a
               href="https://www.linkedin.com/in/diego-quevedo-24a549233"
               target="_blank"
               rel="noopener noreferrer"
+              aria-label="LinkedIn de Diego Esteban Quevedo"
               ><img
                 src="./images/Social Icons/LinkedIn/Negative.png"
-                alt="linkedin-logo"
+                alt=""
                 class="contact__icon"
             /></a>
           </li>
           <li class="contact__item">
             <a
-              href="https://www.facebook.com"
+              href="https://github.com/dieguitoqb947-commits"
               target="_blank"
               rel="noopener noreferrer"
+              aria-label="GitHub de Diego Esteban Quevedo"
               ><img
-                src="./images/Social Icons/Facebook/Negative.png"
-                alt="facebook-logo"
-                class="contact__icon"
-            /></a>
-          </li>
-          <li class="contact__item">
-            <a
-              href="https://www.instagram.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              ><img
-                src="./images/Social Icons/Instagram/Negative.png"
-                alt="instagram-logo"
-                class="contact__icon"
-            /></a>
-          </li>
-          <li class="contact__item">
-            <a href="https://x.com" target="_blank" rel="noopener noreferrer"
-              ><img
-                src="./images/Social Icons/X (Twitter)/Negative.png"
-                alt="xlogo"
+                src="./images/logos/github.png"
+                alt=""
                 class="contact__icon"
             /></a>
           </li>
