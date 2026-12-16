@@ -1,0 +1,23 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import { projects } from '../content/projects';
+import ProjectCard from '../components/ProjectCard.astro';
+---
+
+
+<Layout title="Mis proyectos">
+  <Header />
+  <main>
+    <section class="projects">
+      <h1>Mis proyectos</h1>
+      <ul class="projects__list">
+        {projects.map((project) => (
+          <li class="projects__item" data-category={project.category}>
+            <ProjectCard project={project} />
+          </li>
+        ))}
+      </ul>
+    </section>
+  </main>
+</Layout>

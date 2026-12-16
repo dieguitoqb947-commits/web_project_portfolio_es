@@ -1,18 +1,24 @@
 ---
-import astroLogo from '../assets/astro.svg';
-import background from '../assets/background.svg';
 ---
 
 <div>
 	<section class="hero">
-		<div class="hero-content">
-			<h1>Diego Quevedo</h1>
-			<p>This is a brief introduction about myself and my work.</p>
+		<div class="flex flex-col items-center gap-4 text-center mt-8 sm:mt-16">
+			<section class=" size-48 shrink-0 overflow-hidden rounded-full  ring-slate-200 sm:size-64">
+			<img
+				src="/images/foto_perfil.jpeg"
+				alt="Retrato de Diego Quevedo"
+				class="h-full w-full object-cover object-center"
+			/>
+			</section>
+			<h1 class="text-2xl font-bold text-gray-900 sm:text-3xl">Diego Quevedo</h1>
+			<h2 class="text-lg font-medium text-gray-700 sm:text-xl">Desarrollador Full-Stack Junior</h2>
+			<p class="text-base text-gray-600 sm:text-lg">Creo aplicaciones web con TypeScript, React, Node.js y MongoDB, desde interfaces claras hasta APIs y sistemas de autenticación. Me gradué del bootcamp de TripleTen y aporto más de cuatro años de experiencia en soporte, operaciones y comunicación digital. Busco oportunidades freelance o de tiempo completo donde pueda contribuir a crear productos útiles, seguros y fáciles de usar.</p>
 		</div>
 	</section>
-	<section class="links">
-		<a href="/projects">View My Projects</a>
-		<a href="/contact">Contact Me</a>
+	<section class="flex gap-4 justify-center mt-8 sm:mt-16">
+		<a href="/projects" class="rounded bg-cyan-500 px-4 py-2 text-white hover:bg-cyan-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-300">Explora mis proyectos</a>
+		<a href="/about" class="rounded bg-slate-800 px-4 py-2 text-white hover:bg-slate-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-300">Contacta conmigo</a>
 	</section>
 
 

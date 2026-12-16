@@ -1,0 +1,74 @@
+﻿---
+import type { Project } from '../content/projects';
+
+interface Props {
+  project: Project;
+}
+
+const { project } = Astro.props;
+---
+<article class="card">
+<div class="card__image-wrapper card__image-wrapper--shadow">
+                <img
+                  src={project.image}
+                  alt={project.imageAlt}
+                  class="card__image"
+                />
+                {project.secondaryImage && (
+                  <img
+                    src={project.secondaryImage}
+                    alt={project.secondaryImageAlt ?? ''}
+                    class="card__image card__image--secondary"
+                  />
+                )}
+                <div class="card__logos">
+                  <ul class="card__technologies">
+                    {project.technologies.map((technology) => (
+                        <li>{technology}</li>
+                    ))}
+                    </ul>
+                </div>
+              </div>
+              <div class="card__info card__info-js">
+                <span class="card__tag">{project.label}</span>
+                <h3 class="card__title">{project.title}</h3>
+                <p class="card__description">{project.description}
+                </p>
+                {project.demoCredentials && (
+                  <p class="card__demo">
+                    <span class="card__demo-label">Acceso demo</span>
+                    <code>{project.demoCredentials.email}</code>
+                    <code>{project.demoCredentials.password}</code>
+                  </p>
+                )}
+                <nav class="card__links">
+                    {project.demoUrl && (
+                        <a
+                        href={project.demoUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="card__link"
+                        >
+                        <img src="/images/logos/link.svg" alt="" class="card__link-icon" />
+                        Demo en vivo
+                        </a>
+                    )}
+
+                    {project.repositoryUrl && (
+                        <a
+                        href={project.repositoryUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="card__link"
+                        >
+                        <img
+                            src="/images/logos/github2.png"
+                            alt=""
+                            class="card__link-icon card__link-icon--github"
+                        />
+                        Código
+                        </a>
+                    )}
+                    </nav>
+              </div>
+</article>
