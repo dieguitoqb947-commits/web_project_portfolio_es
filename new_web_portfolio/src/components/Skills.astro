@@ -1,0 +1,98 @@
+---
+const skills = [
+	{
+		name: 'React',
+		image: '/images/logos/react.svg',
+		class: 'col-span-2 min-h-48 sm:row-span-2 sm:min-h-0',
+		logoClass: 'size-24',
+		titleClass: 'text-2xl text-gray-800',
+	},
+	{
+		name: 'TypeScript',
+		image: '/images/logos/typescript.svg',
+		class: 'min-h-36',
+		logoClass: 'size-14',
+		titleClass: 'text-base text-gray-800',
+	},
+	{
+		name: 'Node.js',
+		image: '/images/logos/nodejs.svg',
+		class: 'min-h-36',
+		logoClass: 'size-14',
+		titleClass: 'text-base text-gray-800',
+	},
+	{
+		name: 'MongoDB',
+		image: '/images/logos/mongodb.svg',
+		class: 'min-h-36',
+		logoClass: 'size-14',
+		titleClass: 'text-base text-gray-800',
+	},
+	{
+		name: 'JavaScript',
+		image: '/images/logos/js.svg',
+		class: 'min-h-36',
+		logoClass: 'size-14',
+		titleClass: 'text-base text-gray-800',
+	},
+	{
+		name: 'HTML5',
+		image: '/images/logos/html5.png',
+		class: 'min-h-36',
+		logoClass: 'size-14',
+		titleClass: 'text-base text-gray-800',
+	},
+	{
+		name: 'CSS',
+		image: '/images/logos/css.png',
+		class: 'min-h-36',
+		logoClass: 'size-14',
+		titleClass: 'text-base text-gray-800',
+	},
+	{
+		name: 'Git',
+		image: '/images/logos/git.png',
+		class: 'min-h-36',
+		logoClass: 'size-14',
+		titleClass: 'text-base text-gray-800',
+	},
+	{
+		name: 'GitHub',
+		image: '/images/logos/github.svg',
+		class: 'min-h-36',
+		logoClass: 'size-14',
+		titleClass: 'text-base text-gray-800',
+	},
+
+];
+---
+
+<section id="habilidades" class="px-6 pb-20 border-t border-slate-200 mt-30 pt-20  " aria-labelledby="habilidades-title">
+	<div class="mx-auto max-w-5xl">
+		<p class="text-xl font-bold uppercase tracking-[0.16em] text-orange-500">Stack</p>
+		<h2 id="habilidades-title" class="mt-2 text-3xl font-bold text-gray-800">Habilidades</h2>
+		<p class="mt-3 max-w-2xl text-base leading-relaxed text-gray-600">
+			Las herramientas con las que armo interfaces, APIs y el día a día del proyecto.
+		</p>
+
+		<ul class="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-4 sm:gap-4">
+			{
+				skills.map((skill) => (
+					<li
+						class:list={[
+							'flex flex-col justify-between rounded-3xl border border-slate-200 bg-slate-50 p-5 hover:bg-slate-100 transition-colors duration-300',
+							skill.class,
+						]}
+					>
+						<img
+							src={skill.image}
+							alt={skill.name}
+							class:list={['object-contain', skill.logoClass]}
+						/>
+						<p class:list={['mt-4 font-bold text-xl', skill.titleClass]}>{skill.name}</p>
+					</li>
+				))
+			}
+		</ul>
+	</div>
+</section>
